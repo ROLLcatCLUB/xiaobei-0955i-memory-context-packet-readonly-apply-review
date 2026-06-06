@@ -1,0 +1,60 @@
+{
+  "stage_id": "0955I_MEMORY_CONTEXT_PACKET_READONLY_APPLY",
+  "line_id": "0955_MEMORY_LINE_V0",
+  "output_type": "readonly_excluded_or_pending_candidates",
+  "excluded_or_pending_count": 4,
+  "excluded_or_pending": [
+    {
+      "memory_id": "mem_0955D_0955c_legal_synthetic_teacher_preference",
+      "candidate_status": "draft_candidate",
+      "teacher_review_status": "pending_review",
+      "mapping_result": "review_required",
+      "not_packetized": true,
+      "reason": "review_workspace_decision_required",
+      "draft_candidate_auto_promoted": false
+    },
+    {
+      "memory_id": "mem_0955D_0955c_legal_manual_project_note",
+      "candidate_status": "draft_candidate",
+      "teacher_review_status": "pending_review",
+      "mapping_result": "review_required",
+      "not_packetized": true,
+      "reason": "review_workspace_decision_required",
+      "draft_candidate_auto_promoted": false
+    },
+    {
+      "memory_id": "mem_0955D_0955c_legal_audit_contract_summary",
+      "candidate_status": "draft_candidate",
+      "teacher_review_status": "pending_review",
+      "mapping_result": "review_required",
+      "not_packetized": true,
+      "reason": "review_workspace_decision_required",
+      "draft_candidate_auto_promoted": false
+    },
+    {
+      "source_fixture_id": "0955C_INVALID_FORBIDDEN_FIELD_SENTINEL",
+      "candidate_status": "blocked_by_forbidden_scan",
+      "teacher_review_status": "rejected",
+      "mapping_result": "excluded",
+      "not_packetized": true,
+      "reason": "blocked_by_forbidden_scan",
+      "detected_registry_ids": [
+        "student_name",
+        "feishu_token",
+        "provider_raw_prompt"
+      ]
+    }
+  ],
+  "draft_candidates_not_auto_promoted": true,
+  "forbidden_rejection_preserved": true,
+  "readonly": true,
+  "provider_injection_allowed": false,
+  "memory_store_write_allowed": false,
+  "retrieval_enabled": false,
+  "active_memory_created": false,
+  "approved_context_preview_created": false,
+  "generation_context_injection": false,
+  "provider_context_injection": false,
+  "memory_store_written": false,
+  "provider_called": false
+}

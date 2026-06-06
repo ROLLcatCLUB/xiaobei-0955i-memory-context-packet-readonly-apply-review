@@ -1,0 +1,91 @@
+{
+  "stage_id": "0955I_MEMORY_CONTEXT_PACKET_READONLY_APPLY",
+  "line_id": "0955_MEMORY_LINE_V0",
+  "package_type": "memory_context_packet_readonly_apply_audit_package",
+  "previous_stage": "0955H_MEMORY_CONTEXT_PACKET_MAPPING_CONTRACT",
+  "previous_status": "CONTRACT_PASS",
+  "final_status": "PASS",
+  "recommended_next_stage": "0955J_MEMORY_LINE_V0_SEAL",
+  "next_stage_requires_explicit_decision": false,
+  "zip_path": "docs/audit_packages/memory_context_packet_readonly_apply_0955I.zip",
+  "zip_entry_count": 8,
+  "zip_entries": [
+    "docs/foundation/memory_context_packet_readonly_apply_0955I.md",
+    "docs/foundation/memory_context_packet_readonly_apply_0955I.json",
+    "scripts/memory_context_packet_readonly_mapper_0955I.py",
+    "outputs/memory_line_0955I/readonly_context_packet_preview_0955I.json",
+    "outputs/memory_line_0955I/excluded_candidates_0955I.json",
+    "docs/audit/memory_context_packet_readonly_apply_0955I_report.md",
+    "scripts/validate_memory_context_packet_readonly_apply_0955I.py",
+    "docs/audit_packages/memory_context_packet_readonly_apply_0955I_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "clean_paths_required": true,
+  "forbidden_runtime_paths_excluded": true,
+  "mapper": {
+    "path": "scripts/memory_context_packet_readonly_mapper_0955I.py",
+    "expected_stdout": "0955I_READONLY_CONTEXT_PACKET_MAPPER_RUN_OK",
+    "rerun_requires_0955D_inputs": true
+  },
+  "output_summary": {
+    "readonly_packet_preview_generated": true,
+    "packet_count": 0,
+    "excluded_or_pending_count": 4,
+    "draft_candidates_not_auto_promoted": true,
+    "forbidden_rejection_preserved": true
+  },
+  "apply_rules": {
+    "accepted_candidate": "eligible_for_context_packet_preview",
+    "one_turn_context_candidate": "one_turn_context_packet_candidate",
+    "rejected_candidate": "excluded",
+    "held_candidate": "excluded_until_review",
+    "project_rule_candidate": "excluded_until_separate_gate",
+    "draft_candidate": "review_required"
+  },
+  "locked_packet_flags": {
+    "readonly": true,
+    "provider_injection_allowed": false,
+    "memory_store_write_allowed": false,
+    "retrieval_enabled": false,
+    "active_memory_created": false,
+    "approved_context_preview_created": false,
+    "generation_context_injection": false,
+    "provider_context_injection": false
+  },
+  "boundary_summary": {
+    "readonly_apply": true,
+    "ui_implemented": false,
+    "frontend_modified": false,
+    "backend_modified": false,
+    "runtime_modified": false,
+    "provider_modified": false,
+    "endpoint_created": false,
+    "server_deploy": false,
+    "active_memory_created": false,
+    "approved_context_preview_created": false,
+    "memory_store_written": false,
+    "memory_store_connected": false,
+    "memory_read": false,
+    "memory_write": false,
+    "retrieval_enabled": false,
+    "generation_context_injection": false,
+    "provider_context_injection": false,
+    "provider_called": false,
+    "feishu_read": false,
+    "feishu_writeback": false,
+    "student_data_read": false,
+    "env_secret_read": false,
+    "database_write": false,
+    "formal_scoring": false,
+    "formal_export": false,
+    "automatic_learning_loop": false,
+    "fix_0954H": false
+  },
+  "validator": {
+    "path": "scripts/validate_memory_context_packet_readonly_apply_0955I.py",
+    "no_arg_required": true,
+    "root_arg_required": true,
+    "expected_stdout": "ALL_0955I_MEMORY_CONTEXT_PACKET_READONLY_APPLY_CHECKS_OK"
+  }
+}
